@@ -1,7 +1,7 @@
-#技术
+# 技术
 
 
-##JS
+## JS
 
 
 基本类型：array，object，string
