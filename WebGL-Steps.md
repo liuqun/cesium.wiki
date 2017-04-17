@@ -1,14 +1,16 @@
 # 技术
 ## JS
 基本类型：array，object，string
+
 原型，闭包的理解
+
 HttpRequest的理解
-
 ## HTML5
-
 Canvas API
+
 Workers技术
-##WebGL& OpenGL
+
+## WebGL& OpenGL
 VBO
 Texture
 相机
