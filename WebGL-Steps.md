@@ -32,11 +32,11 @@ Virtual Globe
 向量与矩阵
 
 # 产品
-桌面
+桌面：数据查询&处理&展示
 
-服务端
+服务端：发布数据
 
-WebGL
+WebGL：前端展现&应用
 
 # 书籍
 JavaScript高级程序设计
