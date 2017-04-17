@@ -1,0 +1,32 @@
+#技术
+##JS
+基本类型：array，object，string
+原型，闭包的理解
+HttpRequest的理解
+##HTML5
+Canvas API
+Workers技术
+##WebGL& OpenGL
+VBO
+Texture
+相机
+##工具
+Chrome：调试技术，性能分析
+WebStorm&Sublime
+单元测试框架：jasmine
+##数学
+Virtual Globe
+向量与矩阵
+
+#产品
+桌面
+服务端
+WebGL
+#书籍
+JavaScript高级程序设计
+WebGL编程指南
+OpenGL超级宝典
+3D数学基础
+图形着色器
+3D Engine Design for Virtual Globes
+
