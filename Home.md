@@ -1,6 +1,6 @@
 <p align="center">
 <img src="https://github.com/pasu/ExamplesforCesium/blob/master/wiki/Cesium_Logo_Color.jpg" width="50%" />
-<p align="center"> Cesium Cookbook</p>
+<p align="center"> **Cesium Cookbook**</p>
 </p>
 
 # 0 前言
