@@ -11,3 +11,6 @@
 ### [1.1.3 Cesium总结](https://github.com/pasu/ExamplesforCesium/wiki/1.1.3-Cesium%E6%80%BB%E7%BB%93)
 ## 1.2 Cesium入门
 ## 1.3 总结
+
+# License
+所有文章遵循创作共用版权协议，要求署名、非商业、保持一致 。在满足创作共用版权协议的基础上可以转载，但请以超链接形式注明出处。
