@@ -10,6 +10,7 @@
 ### [1.1.2 Cesium周边](https://github.com/pasu/ExamplesforCesium/wiki/1.1.2-Cesium%E5%91%A8%E8%BE%B9)
 ### [1.1.3 Cesium总结](https://github.com/pasu/ExamplesforCesium/wiki/1.1.3-Cesium%E6%80%BB%E7%BB%93)
 ## 1.2 Cesium入门
+### [1.2.1 开发环境](https://github.com/pasu/ExamplesforCesium/wiki/1.2.1-%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
 ## 1.3 总结
 
 # License
